@@ -1,0 +1,9 @@
+ingestion_timestamp,type,date_echeance,zone,polluant,indice,niveau
+2026-12-04 02:30:33.327790+00:00,vigilance,2026-12-04,Bassin Lyon Nord-Isère,5,2,Jaune
+2026-12-04 02:30:33.327790+00:00,vigilance,2026-12-05,Bassin Lyon Nord-Isère,,1,Vert
+2026-12-04 02:30:33.327790+00:00,depassement,2026-12-03,Bassin Lyon Nord-Isère,O3,7,PAS DE DEPASSEMENT
+2026-12-04 02:30:33.327790+00:00,depassement,2026-12-04,Bassin Lyon Nord-Isère,O3,7,PAS DE DEPASSEMENT
+2026-12-04 02:30:33.327790+00:00,depassement,2026-12-05,Bassin Lyon Nord-Isère,O3,7,PAS DE DEPASSEMENT
+2026-12-04 02:30:33.327790+00:00,depassement,2026-12-03,Bassin Lyon Nord-Isère,PM10,5,PAS DE DEPASSEMENT
+2026-12-04 02:30:33.327790+00:00,depassement,2026-12-04,Bassin Lyon Nord-Isère,PM10,5,PAS DE DEPASSEMENT
+2026-12-04 02:30:33.327790+00:00,depassement,2026-12-05,Bassin Lyon Nord-Isère,PM10,5,PAS DE DEPASSEMENT

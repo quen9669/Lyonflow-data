@@ -7,3 +7,11 @@ ingestion_timestamp,type,date_echeance,zone,polluant,indice,niveau
 2026-12-08 00:01:22.407605+00:00,depassement,2026-12-07,Bassin Lyon Nord-Isère,PM10,5,ALERTE SUR PERSISTANCE
 2026-12-08 00:01:22.407605+00:00,depassement,2026-12-08,Bassin Lyon Nord-Isère,PM10,5,PAS DE DEPASSEMENT
 2026-12-08 00:01:22.407605+00:00,depassement,2026-12-09,Bassin Lyon Nord-Isère,PM10,5,PAS DE DEPASSEMENT
+2026-12-08 05:30:48.018118+00:00,vigilance,2026-12-08,Bassin Lyon Nord-Isère,5,3,Orange
+2026-12-08 05:30:48.018118+00:00,vigilance,2026-12-09,Bassin Lyon Nord-Isère,,1,Vert
+2026-12-08 05:30:48.018118+00:00,depassement,2026-12-07,Bassin Lyon Nord-Isère,O3,7,PAS DE DEPASSEMENT
+2026-12-08 05:30:48.018118+00:00,depassement,2026-12-08,Bassin Lyon Nord-Isère,O3,7,PAS DE DEPASSEMENT
+2026-12-08 05:30:48.018118+00:00,depassement,2026-12-09,Bassin Lyon Nord-Isère,O3,7,PAS DE DEPASSEMENT
+2026-12-08 05:30:48.018118+00:00,depassement,2026-12-07,Bassin Lyon Nord-Isère,PM10,5,ALERTE SUR PERSISTANCE
+2026-12-08 05:30:48.018118+00:00,depassement,2026-12-08,Bassin Lyon Nord-Isère,PM10,5,PAS DE DEPASSEMENT
+2026-12-08 05:30:48.018118+00:00,depassement,2026-12-09,Bassin Lyon Nord-Isère,PM10,5,PAS DE DEPASSEMENT
